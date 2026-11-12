@@ -1,5 +1,6 @@
 # Locally generated EEG arrays; regenerate with scripts in working/.
 /working/frequency_data/
+/downloaded_datasets/
 
 # Model weights stay local; keep the small metrics and prediction files.
 /output_Test/**/checkpoint.pth
