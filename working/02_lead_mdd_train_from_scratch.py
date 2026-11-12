@@ -37,7 +37,7 @@ CHANNELS = (
     "C4", "T8", "P7", "P3", "Pz", "P4", "P8", "O1", "O2",
 )
 DEFAULT_LEAD_ROOT = Path(__file__).resolve().parent.parent / "LEAD-Model"
-DEFAULT_DATA_ROOT = Path(r"C:\Users\ROG\Desktop\LEAD\dataset\L400")
+DEFAULT_DATA_ROOT = DEFAULT_LEAD_ROOT / "dataset" / "L400"
 
 
 def parse_seeds(value: str) -> list[int]:

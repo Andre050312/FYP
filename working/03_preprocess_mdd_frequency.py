@@ -28,7 +28,7 @@ from scipy.signal import butter, sosfiltfilt
 
 
 LEAD_ROOT = Path(__file__).resolve().parent.parent / "LEAD-Model"
-DEFAULT_ASSETS_ROOT = Path(r"C:\Users\ROG\Desktop\LEAD")
+DEFAULT_ASSETS_ROOT = LEAD_ROOT
 BANDS = {
     "delta": (0.5, 4.0),
     "theta": (4.0, 8.0),

@@ -3,7 +3,7 @@
 from pathlib import Path
 
 
-path = Path(r"C:\Users\ROG\Desktop\LEAD\data_provider\data_loader.py")
+path = Path(__file__).resolve().parents[2] / "data_provider" / "data_loader.py"
 text = path.read_text(encoding="utf-8")
 
 new_import = "from data_provider.dataset_loader.adftd_rs_loader import ADFTDRSLoader\n"

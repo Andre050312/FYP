@@ -1,0 +1,267 @@
+{
+  "method": "consistency",
+  "seed": 41,
+  "fold": 3,
+  "split_design": "subject-stratified five-fold with Racz-SZ age/sex balance",
+  "pretrained_checkpoint": "C:\\Users\\ROG\\Desktop\\FYP\\LEAD-Model\\checkpoints\\LEADv2\\pretrain_lead\\LEADv2\\P-Base\\nh8_el12_dm128_df256_seed41\\checkpoint.pth",
+  "data_root": "C:\\Users\\ROG\\Desktop\\FYP\\LEAD-Model\\dataset\\HarmonizedSZ",
+  "pipeline_id": "harmonized_sz_v1",
+  "racz_demographics_source": "schizophrenia_EI_dynamics_table.xlsx / Demographic",
+  "racz_demographics_csv": "C:\\Users\\ROG\\Desktop\\FYP\\working\\racz_demographics.csv",
+  "pretrained_tensors_loaded": 365,
+  "subject_splits": {
+    "RepOD": {
+      "TRAIN": [
+        1,
+        2,
+        3,
+        6,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        19,
+        20,
+        21,
+        23,
+        24,
+        25,
+        26,
+        28
+      ],
+      "VAL": [
+        7,
+        8,
+        16,
+        27
+      ],
+      "TEST": [
+        4,
+        5,
+        14,
+        17,
+        18,
+        22
+      ]
+    },
+    "Racz-SZ": {
+      "TRAIN": [
+        4,
+        5,
+        6,
+        7,
+        9,
+        12,
+        13,
+        14,
+        16,
+        18,
+        22,
+        26,
+        27,
+        28,
+        29,
+        31,
+        33,
+        35,
+        37,
+        40,
+        44,
+        47,
+        50,
+        101,
+        102,
+        103,
+        104,
+        105,
+        109,
+        111,
+        112,
+        116,
+        117,
+        118,
+        120,
+        121,
+        122,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        132,
+        136,
+        138
+      ],
+      "VAL": [
+        2,
+        3,
+        25,
+        34,
+        36,
+        38,
+        45,
+        106,
+        107,
+        115,
+        119,
+        123,
+        131,
+        135
+      ],
+      "TEST": [
+        8,
+        23,
+        30,
+        39,
+        46,
+        48,
+        49,
+        108,
+        113,
+        133,
+        134,
+        137,
+        140,
+        333
+      ]
+    }
+  },
+  "excluded_duplicate_subjects": {
+    "RepOD": {},
+    "Racz-SZ": {
+      "21": 2,
+      "110": 108
+    }
+  },
+  "racz_demographic_summary": {
+    "TRAIN": {
+      "HC": {
+        "subjects": 24,
+        "mean_age": 32.458333333333336,
+        "female": 11
+      },
+      "SZ": {
+        "subjects": 23,
+        "mean_age": 33.95652173913044,
+        "female": 9
+      }
+    },
+    "VAL": {
+      "HC": {
+        "subjects": 7,
+        "mean_age": 34.42857142857143,
+        "female": 2
+      },
+      "SZ": {
+        "subjects": 7,
+        "mean_age": 34.857142857142854,
+        "female": 2
+      }
+    },
+    "TEST": {
+      "HC": {
+        "subjects": 7,
+        "mean_age": 31.714285714285715,
+        "female": 2
+      },
+      "SZ": {
+        "subjects": 7,
+        "mean_age": 33.857142857142854,
+        "female": 3
+      }
+    }
+  },
+  "best_epoch": 3,
+  "epochs_completed": 10,
+  "hyperparameters": {
+    "seed": 41,
+    "fold": 3,
+    "demographic_balanced": true,
+    "epochs": 30,
+    "patience": 7,
+    "batch_size": 16,
+    "steps_per_epoch": 200,
+    "eval_windows_per_subject": 80,
+    "learning_rate": 0.0001,
+    "aux_weight": 0.1,
+    "method": "consistency"
+  },
+  "validation": {
+    "RepOD": {
+      "subjects": 4,
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "macro_f1": 0.3333333333333333,
+      "auroc": 1.0,
+      "confusion_matrix_hc_sz": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    "Racz-SZ": {
+      "subjects": 14,
+      "accuracy": 0.5714285714285714,
+      "balanced_accuracy": 0.5714285714285714,
+      "macro_f1": 0.5625,
+      "auroc": 0.673469387755102,
+      "confusion_matrix_hc_sz": [
+        [
+          5,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ]
+    }
+  },
+  "validation_hc_source_probe_auroc": 1.0,
+  "test": {
+    "RepOD": {
+      "subjects": 6,
+      "accuracy": 0.8333333333333334,
+      "balanced_accuracy": 0.8333333333333333,
+      "macro_f1": 0.8285714285714285,
+      "auroc": 0.888888888888889,
+      "confusion_matrix_hc_sz": [
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "Racz-SZ": {
+      "subjects": 14,
+      "accuracy": 0.7857142857142857,
+      "balanced_accuracy": 0.7857142857142857,
+      "macro_f1": 0.7846153846153847,
+      "auroc": 0.8571428571428571,
+      "confusion_matrix_hc_sz": [
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          5
+        ]
+      ]
+    }
+  },
+  "evaluation": "within-source subject-disjoint; both sources seen during training"
+}

@@ -1,0 +1,168 @@
+{
+  "protocol": "four source folds train, one source fold validation; entire target dataset unseen until final evaluation",
+  "train_source": "RepOD",
+  "test_source": "Racz-SZ",
+  "seed": 41,
+  "fold": 0,
+  "data_root": "C:\\Users\\ROG\\Desktop\\FYP\\LEAD-Model\\dataset\\HarmonizedSZ",
+  "pretrained_tensors_loaded": 365,
+  "train_subject_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11,
+    12,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    21,
+    22,
+    23,
+    25,
+    27,
+    28
+  ],
+  "val_subject_ids": [
+    6,
+    9,
+    13,
+    20,
+    24,
+    26
+  ],
+  "external_subject_ids": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    12,
+    13,
+    14,
+    16,
+    18,
+    22,
+    23,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    111,
+    112,
+    113,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    140,
+    333
+  ],
+  "best_epoch": 4,
+  "epochs_completed": 11,
+  "validation": {
+    "subjects": 6,
+    "accuracy": 0.6666666666666666,
+    "balanced_accuracy": 0.6666666666666666,
+    "macro_f1": 0.6666666666666666,
+    "auroc": 0.7777777777777779,
+    "confusion_matrix_hc_sz": [
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ]
+  },
+  "validation_selected_threshold": 0.38590724766254425,
+  "external_fixed_0.5": {
+    "subjects": 75,
+    "accuracy": 0.5066666666666667,
+    "balanced_accuracy": 0.5074679943100996,
+    "macro_f1": 0.5052594045284364,
+    "auroc": 0.5227596017069702,
+    "confusion_matrix_hc_sz": [
+      [
+        17,
+        21
+      ],
+      [
+        16,
+        21
+      ]
+    ]
+  },
+  "external_validation_threshold": {
+    "balanced_accuracy": 0.548719772403983,
+    "confusion_matrix_hc_sz": [
+      [
+        15,
+        23
+      ],
+      [
+        11,
+        26
+      ]
+    ]
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "experiment": "disease3",
+  "class_names": [
+    "HC",
+    "AD",
+    "FTD"
+  ],
+  "seed": 45,
+  "cross_val": "mccv",
+  "model": "LEADv2 random-initialization 3-class supervised",
+  "data_root": "C:\\Users\\ROG\\Desktop\\LEAD\\dataset\\L400",
+  "metadata": {
+    "ADFTD-RS": {
+      "windows_all_rates": 121825,
+      "T": 400,
+      "C": 19,
+      "selected_sampling_rate": 200
+    }
+  },
+  "subject_ids": {
+    "ADFTD-RS": {
+      "TRAIN": [
+        1,
+        2,
+        7,
+        8,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        40,
+        41,
+        42,
+        43,
+        44,
+        47,
+        48,
+        49,
+        51,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        73,
+        74,
+        76,
+        77,
+        80,
+        81,
+        82,
+        83,
+        84,
+        86,
+        87,
+        88
+      ],
+      "VAL": [
+        3,
+        6,
+        9,
+        11,
+        39,
+        46,
+        65,
+        78,
+        85
+      ],
+      "TEST": [
+        4,
+        5,
+        10,
+        27,
+        45,
+        50,
+        52,
+        72,
+        75,
+        79
+      ]
+    }
+  },
+  "best_epoch": 11,
+  "epochs_completed": 18,
+  "hyperparameters": {
+    "epochs": 30,
+    "patience": 7,
+    "batch_size": 32,
+    "learning_rate": 0.0001,
+    "max_steps": null
+  },
+  "validation": {
+    "window_count": 6227,
+    "subject_count": 9,
+    "window_accuracy": 0.5201541673357958,
+    "window_macro_f1": 0.4881062185690394,
+    "window_auroc_ovr": 0.7010029937660437,
+    "subject_accuracy": 0.5555555555555556,
+    "subject_macro_f1": 0.5555555555555555,
+    "subject_auroc_ovr": 0.7362433862433863,
+    "subject_confusion_matrix": [
+      [
+        3,
+        0,
+        0
+      ],
+      [
+        3,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  "test": null
+}

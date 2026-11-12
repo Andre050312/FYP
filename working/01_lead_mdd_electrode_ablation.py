@@ -31,7 +31,7 @@ from torch.utils.data import DataLoader
 
 
 DEFAULT_LEAD_ROOT = Path(__file__).resolve().parent.parent / "LEAD-Model"
-DEFAULT_ASSETS_ROOT = Path(r"C:\Users\ROG\Desktop\LEAD")
+DEFAULT_ASSETS_ROOT = DEFAULT_LEAD_ROOT
 DEFAULT_CHANNELS = (
     "Fp1", "Fp2", "F7", "F3", "Fz", "F4", "F8", "T7", "C3", "Cz",
     "C4", "T8", "P7", "P3", "Pz", "P4", "P8", "O1", "O2",

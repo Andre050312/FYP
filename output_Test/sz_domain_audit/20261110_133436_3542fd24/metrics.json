@@ -1,0 +1,137 @@
+{
+  "method": "subject-median relative band power (5 bands x 19 channels), L2 logistic regression",
+  "seed": 41,
+  "windows_per_subject": 80,
+  "source_to_target": [
+    {
+      "train_source": "RepOD",
+      "test_source": "Racz-SZ",
+      "source_cv": {
+        "subjects": 28,
+        "accuracy": 0.5357142857142857,
+        "balanced_accuracy": 0.5357142857142857,
+        "auroc": 0.4744897959183674,
+        "confusion_matrix_hc_sz": [
+          [
+            10,
+            4
+          ],
+          [
+            9,
+            5
+          ]
+        ]
+      },
+      "external": {
+        "subjects": 77,
+        "accuracy": 0.45454545454545453,
+        "balanced_accuracy": 0.45715249662618085,
+        "auroc": 0.441970310391363,
+        "confusion_matrix_hc_sz": [
+          [
+            10,
+            29
+          ],
+          [
+            13,
+            25
+          ]
+        ]
+      }
+    },
+    {
+      "train_source": "Racz-SZ",
+      "test_source": "RepOD",
+      "source_cv": {
+        "subjects": 77,
+        "accuracy": 0.6623376623376623,
+        "balanced_accuracy": 0.6616059379217274,
+        "auroc": 0.6707152496626182,
+        "confusion_matrix_hc_sz": [
+          [
+            28,
+            11
+          ],
+          [
+            15,
+            23
+          ]
+        ]
+      },
+      "external": {
+        "subjects": 28,
+        "accuracy": 0.42857142857142855,
+        "balanced_accuracy": 0.4285714285714286,
+        "auroc": 0.3979591836734694,
+        "confusion_matrix_hc_sz": [
+          [
+            5,
+            9
+          ],
+          [
+            7,
+            7
+          ]
+        ]
+      }
+    }
+  ],
+  "healthy_source_predictability": {
+    "subjects": 53,
+    "accuracy": 0.8490566037735849,
+    "balanced_accuracy": 0.8516483516483516,
+    "auroc": 0.9377289377289377,
+    "confusion_matrix_hc_sz": [
+      [
+        12,
+        2
+      ],
+      [
+        6,
+        33
+      ]
+    ]
+  },
+  "band_summary": [
+    {
+      "source": "RepOD",
+      "label": 0,
+      "subjects": 14,
+      "median_relative_delta": 0.2683697376654125,
+      "median_relative_theta": 0.14245551366127285,
+      "median_relative_alpha": 0.2500267131310073,
+      "median_relative_beta": 0.15809299019887263,
+      "median_relative_gamma": 0.031516301330156565
+    },
+    {
+      "source": "RepOD",
+      "label": 1,
+      "subjects": 14,
+      "median_relative_delta": 0.24611450571966953,
+      "median_relative_theta": 0.12101207099060526,
+      "median_relative_alpha": 0.3412497409725581,
+      "median_relative_beta": 0.1511671601067115,
+      "median_relative_gamma": 0.02488171298320075
+    },
+    {
+      "source": "Racz-SZ",
+      "label": 0,
+      "subjects": 39,
+      "median_relative_delta": 0.26805769193445006,
+      "median_relative_theta": 0.12922983579850356,
+      "median_relative_alpha": 0.23354584769032755,
+      "median_relative_beta": 0.14234305640895706,
+      "median_relative_gamma": 0.02551112208815159
+    },
+    {
+      "source": "Racz-SZ",
+      "label": 1,
+      "subjects": 38,
+      "median_relative_delta": 0.2604719091844875,
+      "median_relative_theta": 0.16216103385506284,
+      "median_relative_alpha": 0.24821295690527906,
+      "median_relative_beta": 0.14742964955009602,
+      "median_relative_gamma": 0.021479298216762185
+    }
+  ]
+}

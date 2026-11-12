@@ -6,7 +6,7 @@ from pathlib import Path
 import numpy as np
 
 
-ROOT = Path(r"C:\Users\ROG\Desktop\LEAD\dataset\L400\ADFTD-RS")
+ROOT = Path(__file__).resolve().parents[2] / "dataset" / "L400" / "ADFTD-RS"
 T = 400
 CHANNELS = [
     "Fp1", "Fp2", "F7", "F3", "Fz", "F4", "F8", "T7", "C3", "Cz",

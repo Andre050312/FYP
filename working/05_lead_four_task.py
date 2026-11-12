@@ -48,7 +48,7 @@ def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--lead-root", type=Path, default=FYP_ROOT / "LEAD-Model")
     parser.add_argument("--data-root", type=Path,
-                        default=Path(r"C:\Users\ROG\Desktop\LEAD\dataset\L400"))
+                        default=FYP_ROOT / "LEAD-Model" / "dataset" / "L400")
     parser.add_argument("--output-root", type=Path,
                         default=FYP_ROOT / "output_Test" / "four_task")
     parser.add_argument("--seed", type=int, default=41)

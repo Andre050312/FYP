@@ -1,0 +1,224 @@
+{
+  "method": "balanced",
+  "seed": 41,
+  "fold": 3,
+  "split_design": "subject-stratified five-fold",
+  "pretrained_checkpoint": "C:\\Users\\ROG\\Desktop\\FYP\\LEAD-Model\\checkpoints\\LEADv2\\pretrain_lead\\LEADv2\\P-Base\\nh8_el12_dm128_df256_seed41\\checkpoint.pth",
+  "pretrained_tensors_loaded": 365,
+  "subject_splits": {
+    "RepOD": {
+      "TRAIN": [
+        1,
+        2,
+        3,
+        6,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        19,
+        20,
+        21,
+        23,
+        24,
+        25,
+        26,
+        28
+      ],
+      "VAL": [
+        7,
+        8,
+        16,
+        27
+      ],
+      "TEST": [
+        4,
+        5,
+        14,
+        17,
+        18,
+        22
+      ]
+    },
+    "Racz-SZ": {
+      "TRAIN": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        13,
+        14,
+        16,
+        22,
+        25,
+        26,
+        27,
+        29,
+        30,
+        34,
+        35,
+        36,
+        38,
+        40,
+        45,
+        47,
+        48,
+        50,
+        101,
+        102,
+        103,
+        105,
+        107,
+        109,
+        112,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        124,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        135,
+        136,
+        138,
+        140
+      ],
+      "VAL": [
+        12,
+        28,
+        31,
+        37,
+        39,
+        46,
+        49,
+        106,
+        108,
+        111,
+        113,
+        133,
+        134,
+        333
+      ],
+      "TEST": [
+        7,
+        8,
+        9,
+        18,
+        23,
+        33,
+        44,
+        104,
+        115,
+        116,
+        123,
+        125,
+        126,
+        137
+      ]
+    }
+  },
+  "excluded_duplicate_subjects": {
+    "RepOD": {},
+    "Racz-SZ": {
+      "21": 2,
+      "110": 108
+    }
+  },
+  "best_epoch": 2,
+  "epochs_completed": 9,
+  "hyperparameters": {
+    "seed": 41,
+    "fold": 3,
+    "epochs": 30,
+    "patience": 7,
+    "batch_size": 16,
+    "steps_per_epoch": 200,
+    "eval_windows_per_subject": 80,
+    "learning_rate": 0.0001,
+    "aux_weight": 0.1,
+    "method": "balanced"
+  },
+  "validation": {
+    "RepOD": {
+      "subjects": 4,
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "macro_f1": 0.3333333333333333,
+      "auroc": 0.75,
+      "confusion_matrix_hc_sz": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    "Racz-SZ": {
+      "subjects": 14,
+      "accuracy": 0.5714285714285714,
+      "balanced_accuracy": 0.5714285714285714,
+      "macro_f1": 0.5625,
+      "auroc": 0.673469387755102,
+      "confusion_matrix_hc_sz": [
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ]
+    }
+  },
+  "validation_hc_source_probe_auroc": 1.0,
+  "test": {
+    "RepOD": {
+      "subjects": 6,
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "macro_f1": 0.3333333333333333,
+      "auroc": 0.6666666666666667,
+      "confusion_matrix_hc_sz": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "Racz-SZ": {
+      "subjects": 14,
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "macro_f1": 0.47593582887700536,
+      "auroc": 0.6122448979591837,
+      "confusion_matrix_hc_sz": [
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          5
+        ]
+      ]
+    }
+  },
+  "evaluation": "within-source subject-disjoint; both sources seen during training"
+}
