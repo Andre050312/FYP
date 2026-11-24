@@ -1,0 +1,50 @@
+{
+  "protocol": "MSU source-only k-NN selection; RepOD final external test",
+  "source_checkpoint": "C:\\Users\\ROG\\Desktop\\FYP\\output_Test\\msu_repod_20s_raw_full\\MSU-SZ_to_RepOD-SZ\\seed41_fold3_20261121_204632_23a88efa",
+  "fold": 3,
+  "seed": 41,
+  "chunk_seconds": 20,
+  "chosen": "pca16_knn3",
+  "candidate_validation": {
+    "pca16_knn3": {
+      "subjects": 17,
+      "balanced_accuracy": 1.0,
+      "auroc": 1.0
+    },
+    "pca16_knn5": {
+      "subjects": 17,
+      "balanced_accuracy": 1.0,
+      "auroc": 1.0
+    },
+    "pca16_knn7": {
+      "subjects": 17,
+      "balanced_accuracy": 1.0,
+      "auroc": 1.0
+    },
+    "pca32_knn3": {
+      "subjects": 17,
+      "balanced_accuracy": 1.0,
+      "auroc": 1.0
+    },
+    "pca32_knn5": {
+      "subjects": 17,
+      "balanced_accuracy": 1.0,
+      "auroc": 1.0
+    },
+    "pca32_knn7": {
+      "subjects": 17,
+      "balanced_accuracy": 1.0,
+      "auroc": 1.0
+    }
+  },
+  "validation": {
+    "subjects": 17,
+    "balanced_accuracy": 1.0,
+    "auroc": 1.0
+  },
+  "external_fixed_0.5": {
+    "subjects": 28,
+    "balanced_accuracy": 0.5,
+    "auroc": 0.5331632653061225
+  }
+}

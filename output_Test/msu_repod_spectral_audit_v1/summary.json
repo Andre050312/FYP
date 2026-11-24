@@ -1,0 +1,277 @@
+{
+  "method": "2 s LEAD-normalized chunks; Welch PSD; each subject weighted once",
+  "max_chunks_per_subject": 80,
+  "raw_unit_status": "MSU .eea physical unit not confirmed; no unit conversion inferred",
+  "groups": {
+    "MSU-SZ": {
+      "0": {
+        "delta": 0.21221128106117249,
+        "theta": 0.2246246486902237,
+        "alpha": 0.4581805169582367,
+        "beta": 0.10997983813285828,
+        "gamma": 0.005673280917108059
+      },
+      "1": {
+        "delta": 0.237920343875885,
+        "theta": 0.24295218288898468,
+        "alpha": 0.34231045842170715,
+        "beta": 0.11468620598316193,
+        "gamma": 0.004472644999623299
+      }
+    },
+    "RepOD-SZ": {
+      "0": {
+        "delta": 0.24976027011871338,
+        "theta": 0.16784367710351944,
+        "alpha": 0.34771789610385895,
+        "beta": 0.19717536866664886,
+        "gamma": 0.025757545605301857
+      },
+      "1": {
+        "delta": 0.21770058572292328,
+        "theta": 0.1541249006986618,
+        "alpha": 0.4182576984167099,
+        "beta": 0.169552780687809,
+        "gamma": 0.028529995121061802
+      }
+    }
+  },
+  "electrode_alpha": [
+    {
+      "source": "MSU-SZ",
+      "electrode": "F7",
+      "hc_median": 0.3744927644729614,
+      "sz_median": 0.27212321758270264,
+      "sz_minus_hc": -0.10236954689025879
+    },
+    {
+      "source": "MSU-SZ",
+      "electrode": "F3",
+      "hc_median": 0.36397022008895874,
+      "sz_median": 0.24870991706848145,
+      "sz_minus_hc": -0.1152603030204773
+    },
+    {
+      "source": "MSU-SZ",
+      "electrode": "F4",
+      "hc_median": 0.35533782839775085,
+      "sz_median": 0.2648436725139618,
+      "sz_minus_hc": -0.09049415588378906
+    },
+    {
+      "source": "MSU-SZ",
+      "electrode": "F8",
+      "hc_median": 0.3671409785747528,
+      "sz_median": 0.27238065004348755,
+      "sz_minus_hc": -0.09476032853126526
+    },
+    {
+      "source": "MSU-SZ",
+      "electrode": "T7",
+      "hc_median": 0.39493146538734436,
+      "sz_median": 0.312929630279541,
+      "sz_minus_hc": -0.08200183510780334
+    },
+    {
+      "source": "MSU-SZ",
+      "electrode": "C3",
+      "hc_median": 0.4148639738559723,
+      "sz_median": 0.3434528708457947,
+      "sz_minus_hc": -0.07141110301017761
+    },
+    {
+      "source": "MSU-SZ",
+      "electrode": "Cz",
+      "hc_median": 0.38045865297317505,
+      "sz_median": 0.27315741777420044,
+      "sz_minus_hc": -0.10730123519897461
+    },
+    {
+      "source": "MSU-SZ",
+      "electrode": "C4",
+      "hc_median": 0.4093429744243622,
+      "sz_median": 0.33335933089256287,
+      "sz_minus_hc": -0.07598364353179932
+    },
+    {
+      "source": "MSU-SZ",
+      "electrode": "T8",
+      "hc_median": 0.3712869882583618,
+      "sz_median": 0.2998952567577362,
+      "sz_minus_hc": -0.07139173150062561
+    },
+    {
+      "source": "MSU-SZ",
+      "electrode": "P7",
+      "hc_median": 0.3654022812843323,
+      "sz_median": 0.33038875460624695,
+      "sz_minus_hc": -0.03501352667808533
+    },
+    {
+      "source": "MSU-SZ",
+      "electrode": "P3",
+      "hc_median": 0.5082014799118042,
+      "sz_median": 0.3587287664413452,
+      "sz_minus_hc": -0.14947271347045898
+    },
+    {
+      "source": "MSU-SZ",
+      "electrode": "Pz",
+      "hc_median": 0.47723981738090515,
+      "sz_median": 0.39789751172065735,
+      "sz_minus_hc": -0.0793423056602478
+    },
+    {
+      "source": "MSU-SZ",
+      "electrode": "P4",
+      "hc_median": 0.5382921695709229,
+      "sz_median": 0.43024981021881104,
+      "sz_minus_hc": -0.10804235935211182
+    },
+    {
+      "source": "MSU-SZ",
+      "electrode": "P8",
+      "hc_median": 0.3999556601047516,
+      "sz_median": 0.36173883080482483,
+      "sz_minus_hc": -0.03821682929992676
+    },
+    {
+      "source": "MSU-SZ",
+      "electrode": "O1",
+      "hc_median": 0.6338129043579102,
+      "sz_median": 0.4457630515098572,
+      "sz_minus_hc": -0.18804985284805298
+    },
+    {
+      "source": "MSU-SZ",
+      "electrode": "O2",
+      "hc_median": 0.6690214276313782,
+      "sz_median": 0.4751773178577423,
+      "sz_minus_hc": -0.19384410977363586
+    },
+    {
+      "source": "RepOD-SZ",
+      "electrode": "F7",
+      "hc_median": 0.26852652430534363,
+      "sz_median": 0.32573696970939636,
+      "sz_minus_hc": 0.057210445404052734
+    },
+    {
+      "source": "RepOD-SZ",
+      "electrode": "F3",
+      "hc_median": 0.325295552611351,
+      "sz_median": 0.3861382454633713,
+      "sz_minus_hc": 0.060842692852020264
+    },
+    {
+      "source": "RepOD-SZ",
+      "electrode": "F4",
+      "hc_median": 0.3155842423439026,
+      "sz_median": 0.3875541388988495,
+      "sz_minus_hc": 0.0719698965549469
+    },
+    {
+      "source": "RepOD-SZ",
+      "electrode": "F8",
+      "hc_median": 0.25178977102041245,
+      "sz_median": 0.31950443983078003,
+      "sz_minus_hc": 0.06771466881036758
+    },
+    {
+      "source": "RepOD-SZ",
+      "electrode": "T7",
+      "hc_median": 0.2511919140815735,
+      "sz_median": 0.33479544520378113,
+      "sz_minus_hc": 0.08360353112220764
+    },
+    {
+      "source": "RepOD-SZ",
+      "electrode": "C3",
+      "hc_median": 0.3632409870624542,
+      "sz_median": 0.42561860382556915,
+      "sz_minus_hc": 0.06237761676311493
+    },
+    {
+      "source": "RepOD-SZ",
+      "electrode": "Cz",
+      "hc_median": 0.36920304596424103,
+      "sz_median": 0.3941992521286011,
+      "sz_minus_hc": 0.024996206164360046
+    },
+    {
+      "source": "RepOD-SZ",
+      "electrode": "C4",
+      "hc_median": 0.33769723773002625,
+      "sz_median": 0.3846820890903473,
+      "sz_minus_hc": 0.046984851360321045
+    },
+    {
+      "source": "RepOD-SZ",
+      "electrode": "T8",
+      "hc_median": 0.27411480247974396,
+      "sz_median": 0.30599652230739594,
+      "sz_minus_hc": 0.03188171982765198
+    },
+    {
+      "source": "RepOD-SZ",
+      "electrode": "P7",
+      "hc_median": 0.3587720990180969,
+      "sz_median": 0.3954472243785858,
+      "sz_minus_hc": 0.03667512536048889
+    },
+    {
+      "source": "RepOD-SZ",
+      "electrode": "P3",
+      "hc_median": 0.31372639536857605,
+      "sz_median": 0.45244041085243225,
+      "sz_minus_hc": 0.1387140154838562
+    },
+    {
+      "source": "RepOD-SZ",
+      "electrode": "Pz",
+      "hc_median": 0.30384984612464905,
+      "sz_median": 0.4384598881006241,
+      "sz_minus_hc": 0.13461004197597504
+    },
+    {
+      "source": "RepOD-SZ",
+      "electrode": "P4",
+      "hc_median": 0.2997712641954422,
+      "sz_median": 0.4852619469165802,
+      "sz_minus_hc": 0.185490682721138
+    },
+    {
+      "source": "RepOD-SZ",
+      "electrode": "P8",
+      "hc_median": 0.45989301800727844,
+      "sz_median": 0.42400896549224854,
+      "sz_minus_hc": -0.03588405251502991
+    },
+    {
+      "source": "RepOD-SZ",
+      "electrode": "O1",
+      "hc_median": 0.5774272084236145,
+      "sz_median": 0.5650835335254669,
+      "sz_minus_hc": -0.012343674898147583
+    },
+    {
+      "source": "RepOD-SZ",
+      "electrode": "O2",
+      "hc_median": 0.6051620244979858,
+      "sz_median": 0.5467599779367447,
+      "sz_minus_hc": -0.05840204656124115
+    }
+  ],
+  "alpha_leave_one_subject_out": {
+    "MSU-SZ": {
+      "min_sz_minus_hc": -0.12771883606910706,
+      "max_sz_minus_hc": -0.10655216872692108,
+      "direction_stable": true
+    },
+    "RepOD-SZ": {
+      "min_sz_minus_hc": 0.03772194683551788,
+      "max_sz_minus_hc": 0.10335765779018402,
+      "direction_stable": true
+    }
+  }
+}

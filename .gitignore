@@ -12,6 +12,8 @@
 /LEAD-Model/downloads/
 /LEAD-Model/results/
 /LEAD-Model/**/__pycache__/
+**/__pycache__/
+*.pyc
 
 # Temporary presentation-build files.
 /.build_*/
