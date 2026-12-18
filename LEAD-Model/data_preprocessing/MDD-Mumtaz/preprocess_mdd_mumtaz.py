@@ -105,8 +105,8 @@ def clean(window: np.ndarray, args: argparse.Namespace) -> bool:
 
 def main() -> None:
     args = parse_args()
-    if args.sampling_rate != 200 or args.segment_length != 400:
-        raise ValueError("This L400 protocol requires 200 Hz and 400 samples")
+    if args.sampling_rate != 200 or args.segment_length not in (400, 4000):
+        raise ValueError("Expected 200 Hz and either 400 or 4000 samples")
     if not 0 < args.step <= args.segment_length:
         raise ValueError("Require 0 < step <= segment-length")
     if not 0 <= args.low_cut < args.high_cut < args.sampling_rate / 2:
@@ -136,7 +136,7 @@ def main() -> None:
                 np.ascontiguousarray(window).tofile(x_file)
                 np.asarray((label, subject_id, args.sampling_rate), dtype=np.float32).tofile(y_file)
                 kept += 1
-            if kept == 0:
+            if kept == 0 and args.segment_length == 400:
                 raise ValueError(f"{path.name}: no clean windows retained")
             kept_total += kept
             rejected_total += rejected
@@ -148,6 +148,8 @@ def main() -> None:
             })
             print(f"[{index:02d}/{len(records)}] {path.name}: kept={kept}, rejected={rejected}", flush=True)
 
+    if kept_total == 0:
+        raise ValueError("No clean windows retained")
     expected_x = kept_total * args.segment_length * len(CHANNELS) * 4
     expected_y = kept_total * 3 * 4
     if x_part.stat().st_size != expected_x or y_part.stat().st_size != expected_y:

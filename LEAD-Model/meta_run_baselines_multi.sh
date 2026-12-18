@@ -8,9 +8,6 @@ bash ./scripts/BIOT/supervised/BIOT/S-1-Multi.sh
 # CBraMod
 bash ./scripts/CBraMod/supervised/CBraMod/S-1-Multi.sh
 
-# LaBraM
-bash ./scripts/LaBraM/supervised/LaBraM/S-1-Multi.sh
-
 # CSBrain
 bash ./scripts/CSBrain/supervised/CSBrain/S-1-Multi.sh
 

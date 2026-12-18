@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import argparse
 import csv
 import json
 import zipfile
@@ -22,8 +23,15 @@ LABEL = {"C": 0, "A": 1, "F": 2}
 
 
 def main() -> None:
-    if OUTPUT.exists():
-        raise FileExistsError(f"Refusing to overwrite {OUTPUT}")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output-root", type=Path, default=OUTPUT)
+    parser.add_argument("--window-seconds", type=int, choices=(2, 20), default=2)
+    args = parser.parse_args()
+    output = args.output_root
+    samples = args.window_seconds * 200
+    step = 200 if samples == 400 else 1000
+    if output.exists():
+        raise FileExistsError(f"Refusing to overwrite {output}")
     with zipfile.ZipFile(ARCHIVE) as archive:
         if archive.testzip() is not None:
             raise RuntimeError("Archive CRC failed")
@@ -40,14 +48,14 @@ def main() -> None:
             subjects.append((sid, LABEL[group], entry))
         if len(subjects) != 88 or len({sid for sid, _, _ in subjects}) != 88:
             raise ValueError("Expected 88 distinct subjects")
-        OUTPUT.mkdir(parents=True)
-        data_file = OUTPUT / "X.dat"
-        label_file = OUTPUT / "y.dat"
+        output.mkdir(parents=True)
+        data_file = output / "X.dat"
+        label_file = output / "y.dat"
         counts = {}
         total = 0
         with data_file.open("wb") as x_out, label_file.open("wb") as y_out:
             for i, (sid, label, entry) in enumerate(subjects, 1):
-                temp_path = OUTPUT / "_current.set"
+                temp_path = output / "_current.set"
                 temp_path.write_bytes(archive.read(entry))
                 try:
                     raw = mne.io.read_raw_eeglab(temp_path, preload=True, verbose="ERROR")
@@ -61,7 +69,7 @@ def main() -> None:
                     signal = resample_poly(raw.get_data().T, 2, 5, axis=0).astype("float32")
                     if not np.isfinite(signal).all():
                         raise ValueError(f"{entry}: nonfinite values")
-                    windows = np.lib.stride_tricks.sliding_window_view(signal, 400, axis=0)[::200]
+                    windows = np.lib.stride_tricks.sliding_window_view(signal, samples, axis=0)[::step]
                     windows = np.transpose(windows, (0, 2, 1))
                     for window in windows:
                         x_out.write(np.ascontiguousarray(window).tobytes())
@@ -72,13 +80,13 @@ def main() -> None:
                     print(f"[{i:02d}/88] subject {sid:03d}: {len(windows)} windows", flush=True)
                 finally:
                     temp_path.unlink(missing_ok=True)
-        meta = {"N": total, "T": 400, "C": 19, "channels": CHANNELS,
+        meta = {"N": total, "T": samples, "C": 19, "channels": CHANNELS,
                 "SAMPLE_RATE_LIST": [200], "label_map": {"CN": 0, "AD": 1, "FTD": 2},
                 "source": "OpenNeuro ds006036 via NEMAR on006036 v1.0.0",
                 "source_variant": "dataset-provided EEGLAB derivatives, photostimulation",
                 "subject_window_counts": counts, "X_path": "X.dat", "y_path": "y.dat"}
-        (OUTPUT / "meta.json").write_text(json.dumps(meta, indent=2), encoding="utf-8")
-        print(f"Saved {total} windows to {OUTPUT}")
+        (output / "meta.json").write_text(json.dumps(meta, indent=2), encoding="utf-8")
+        print(f"Saved {total} windows to {output}")
 
 
 if __name__ == "__main__":

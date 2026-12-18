@@ -2,8 +2,19 @@
 /working/frequency_data/
 /downloaded_datasets/
 
-# Model weights stay local; keep the small metrics and prediction files.
-/output_Test/**/checkpoint.pth
+# Keep new experiment artifacts and reports local.
+/output_Test/
+/outputs/
+/OUTPUT-汇报/
+*.pth
+*.pt
+*.ckpt
+*.edf
+*.eea
+*.dat
+*.ppt
+*.pptx
+*.pdf
 
 # LEAD-Model is a code-only copy; keep local data, weights and results out of Git.
 /LEAD-Model/dataset/
@@ -18,3 +29,6 @@
 # Temporary presentation-build files.
 /.build_*/
 /.chart-data-*/
+/.fyp*brief/
+/.ppt_best_template/
+node_modules/

@@ -30,14 +30,14 @@ SOURCES = ('MSU-SZ', 'RepOD-SZ')
 
 
 class LEAD16(nn.Module):
-    def __init__(self, chunk_seconds=2):
+    def __init__(self, chunk_seconds=2, channels=CHANNELS):
         super().__init__()
         from models.LEADv2 import Model
         cfg = SimpleNamespace(task_name='supervised', output_attention=False,
                               patch_len=50, stride=50, enc_in=16, seq_len=chunk_seconds * 200,
                               d_model=128, n_heads=8, e_layers=12, d_ff=256,
                               dropout=0.1, activation='gelu',
-                              channel_names=','.join(CHANNELS),
+                              channel_names=','.join(channels),
                               montage_name='standard_1005', augmentations='patch', num_class=2)
         base = Model(cfg)
         self.embedding = base.enc_embedding

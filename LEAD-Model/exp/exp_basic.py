@@ -1,7 +1,7 @@
 import os
 import torch
 from models import (ADformer, TCN, Transformer, EEGConformer, TimesNet, MedGNN, CBraMod, EEGNet, LEAD,
-                    ManualFeature, EEGInception, LEADv2, LaBraM, MNet, BIOT, iTransformer,
+                    ManualFeature, EEGInception, LEADv2, MNet, BIOT, iTransformer,
                     PatchTST, ModernTCN, CSBrain)
 
 
@@ -22,7 +22,6 @@ class Exp_Basic(object):
             'BIOT': BIOT,
             'PatchTST': PatchTST,
             'ModernTCN': ModernTCN,
-            'LaBraM': LaBraM,
             'MNet': MNet,
             'iTransformer': iTransformer,
             'CSBrain': CSBrain,
